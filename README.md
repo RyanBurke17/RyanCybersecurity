@@ -2,16 +2,16 @@
 
 <h2>👨‍💻 Cybersecurity Projects:</h2>
 
-  - [Active Directory Home Lab](https://github.com/joshmadakor1/Algorithms-Practice)
+  - [Active Directory Home Lab]([https://github.com/joshmadakor1/Algorithms-Practice](https://www.coursera.org/account/accomplishments/certificate/DNKNYP49PUWB))
 
  <h2>🌟Certifications</h2>
  
-- [Google IT Support Professional](https://www.youtube.com/watch?v=a83ASGn_V_s)
-- [Google Cybersecurity Professional](https://www.youtube.com/watch?v=uHy3oM7NnoU)
-- [ISC2 Certified in Cybersecurity](https://www.youtube.com/watch?v=N-L9hklSlNk)
-- [IBM Cybersecurity Analyst](https://www.youtube.com/watch?v=OfvdQeh79s0)
-- [Programing for Everybody (Getting Started with Python)](https://www.youtube.com/watch?v=E2MwRWxDBkA)
-- [INFOSEC Introduction to Python for Cybersecurity](https://www.youtube.com/watch?v=E2MwRWxDBkA)
+- [Google IT Support Professional](https://www.coursera.org/account/accomplishments/specialization/certificate/UHCKZGXKT2ZU)
+- [Google Cybersecurity Professional](https://www.coursera.org/account/accomplishments/specialization/certificate/UNCCSLPBYKKE)
+- [ISC2 Certified in Cybersecurity](https://www.coursera.org/account/accomplishments/specialization/certificate/FXAEF4WA3YZ7)
+- [IBM Cybersecurity Analyst](https://www.coursera.org/account/accomplishments/specialization/certificate/5UFJVDKPEVDW)
+- [Programing for Everybody (Getting Started with Python)](https://www.coursera.org/account/accomplishments/certificate/YXG9DA3JH42G)
+- [INFOSEC Introduction to Python for Cybersecurity](https://www.coursera.org/account/accomplishments/certificate/DNKNYP49PUWB)
 
 <h2> 🤳 Connect with me:</h2>
 
