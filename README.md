@@ -23,7 +23,7 @@
 [twitter]: https://twitter.com/joshmadakor
 [youtube]: https://www.youtube.com/c/joshmadakor
 [instagram]: https://www.instagram.com/joshmadakor/
-[linkedin]: www.linkedin.com/in/ryan-burke-2b63a6278
+[linkedin]: http://www.linkedin.com/in/ryan-burke-2b63a6278
 
 
 
