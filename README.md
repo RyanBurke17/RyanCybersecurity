@@ -6,7 +6,7 @@
   - [Python for Everybody](https://www.coursera.org/account/accomplishments/verify/YXG9DA3JH42G)
   - [Penetration Testing, Incident Response and Forensics](https://www.coursera.org/account/accomplishments/verify/5MBUY3VRYZLA)
   - [Applied ChatGPT for Cybersecurity](https://www.coursera.org/account/accomplishments/verify/DNKNYP49PUWB)
-  - [Cybersecurity Identity and Access Solutions using Azure AD](https://www.coursera.org/account/accomplishments/verify/UAVVVDV6DDPJ))
+  - [Cybersecurity Identity and Access Solutions using Azure AD](https://www.coursera.org/account/accomplishments/verify/UAVVVDV6DDPJ)
 
 
 
