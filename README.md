@@ -2,11 +2,11 @@
 
 <h2>👨‍💻 Cybersecurity Projects:</h2>
 
-  - [Active Directory Home Lab](https://www.coursera.org/account/accomplishments/professional-cert/UNCCSLPBYKKE)
-  - [Active Directory Home Lab](https://www.coursera.org/account/accomplishments/professional-cert/UNCCSLPBYKKE)
-  - [Active Directory Home Lab](https://www.coursera.org/account/accomplishments/professional-cert/UNCCSLPBYKKE)
-  - [Active Directory Home Lab](https://www.coursera.org/account/accomplishments/professional-cert/UNCCSLPBYKKE)
-  - [Active Directory Home Lab](https://www.coursera.org/account/accomplishments/professional-cert/UNCCSLPBYKKE)
+  - [Prompt Engineering for ChatGPT](https://www.coursera.org/account/accomplishments/verify/5M48YXM449HK)
+  - [Python for Everybody](https://www.coursera.org/account/accomplishments/verify/YXG9DA3JH42G)
+  - [Penetration Testing, Incident Response and Forensics](https://www.coursera.org/account/accomplishments/verify/5MBUY3VRYZLA)
+  - [Applied ChatGPT for Cybersecurity](https://www.coursera.org/account/accomplishments/verify/DNKNYP49PUWB)
+  - [Cybersecurity Identity and Access Solutions using Azure AD](https://www.coursera.org/account/accomplishments/verify/UAVVVDV6DDPJ))
 
 
 
