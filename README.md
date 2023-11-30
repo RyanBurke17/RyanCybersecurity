@@ -18,11 +18,11 @@
 
  <h2>🌟Certifications</h2>
  
-- [Google IT Support Professional](https://www.coursera.org/account/accomplishments/specialization/certificate/UHCKZGXKT2ZU)
+- [Google IT Support Professional](https://www.coursera.org/account/accomplishments/professional-cert/UHCKZGXKT2ZU)
 - [Google Cybersecurity Professional](https://www.coursera.org/account/accomplishments/specialization/certificate/UNCCSLPBYKKE)
-- [ISC2 Certified in Cybersecurity](https://www.coursera.org/account/accomplishments/specialization/certificate/FXAEF4WA3YZ7)
-- [IBM Cybersecurity Analyst](https://www.coursera.org/account/accomplishments/specialization/certificate/5UFJVDKPEVDW)
-- [Programing for Everybody (Getting Started with Python)](https://www.coursera.org/account/accomplishments/certificate/YXG9DA3JH42G)
+- [ISC2 Certified in Cybersecurity](https://www.coursera.org/account/accomplishments/specialization/FXAEF4WA3YZ7)
+- [IBM Cybersecurity Analyst](https://www.coursera.org/account/accomplishments/professional-cert/5UFJVDKPEVDW)
+- [Programing for Everybody (Getting Started with Python)](https://www.coursera.org/account/accomplishments/verify/YXG9DA3JH42G)
 - [INFOSEC Introduction to Python for Cybersecurity](https://www.coursera.org/account/accomplishments/certificate/DNKNYP49PUWB)
 
 <h2> 🤳 Connect with me:</h2>
