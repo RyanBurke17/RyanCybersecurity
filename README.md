@@ -23,7 +23,7 @@
 - [ISC2 Certified in Cybersecurity](https://www.coursera.org/account/accomplishments/specialization/FXAEF4WA3YZ7)
 - [IBM Cybersecurity Analyst](https://www.coursera.org/account/accomplishments/professional-cert/5UFJVDKPEVDW)
 - [Programing for Everybody (Getting Started with Python)](https://www.coursera.org/account/accomplishments/verify/YXG9DA3JH42G)
-- [INFOSEC Introduction to Python for Cybersecurity](https://www.coursera.org/account/accomplishments/certificate/DNKNYP49PUWB)
+- [CompTIA Security+ Certification](https://www.credly.com/badges/6214a062-9059-4380-b9e5-c068824f92fa/public_url))
 
 <h2> 🤳 Connect with me:</h2>
 
