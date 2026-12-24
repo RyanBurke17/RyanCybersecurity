@@ -1,4 +1,4 @@
-<h1>Hi, I'm Ryan! <br/><a href="https://www.coursera.org/account/accomplishments/professional-cert/UNCCSLPBYKKE/">Cybersecurity Professional</a>, <a href="https://www.linkedin.com/in/ryan-burke-2b63a6278">IT Professonal</a></h1>
+<h1>Hi, I'm Ryan! <br/><a href="https://www.coursera.org/account/accomplishments/professional-cert/UNCCSLPBYKKE/">Cybersecurity Professional</a>, <a href="https://www.linkedin.com/in/ryan-burke-2b63a6278">IT Professional</a></h1>
 
 <h2>👨‍💻 Cybersecurity Projects:</h2>
 
