@@ -34,6 +34,6 @@
 
 [twitter]: https://twitter.com
 [youtube]: https://www.youtube.com
-[instagram]: https://www.instagram.com
+[instagram]: https://www.credly.com/users/ryan-burke.194b7347/badges/credly
 [linkedin]: http://www.linkedin.com/in/ryan-burke-2b63a6278
 
